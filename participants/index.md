@@ -4,6 +4,8 @@ layout: default
 
 
 <style>  
+
+<!--
  
     
 
@@ -432,4 +434,4 @@ The list of registered participants for Nordan 2026 (updated on Mar 31, 2026):
 
 </ul>
 
-
+-->
