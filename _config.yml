@@ -46,14 +46,19 @@ conference:
     links:
       - name: Photos
         relative_url: /photos/
+        activatable: false
       - name: Booklets and Program
         relative_url: /program/
+        activatable: false
       - name: Location
         relative_url: /location/
+        activatable: false
       - name: Registration and Abstract
         relative_url: /registration/
+        activatable: false
       - name: Participants
         relative_url: /participants/
+        activatable: false
       - name: KAUS
         relative_url: /kaus/
       - name: Previous Editions of Nordan
@@ -153,13 +158,13 @@ conference:
       links:
         - name: Program
           relative_url: /kaus/program/
-          activatable: true
+          activatable: false
         - name: Participants
           relative_url: /kaus/participants/
-          activatable: true
+          activatable: false
         - name: Location
           relative_url: /kaus/location/
-          activatable: true
+          activatable: false
         - name: NORDAN
           relative_url: /
           activatable: false
