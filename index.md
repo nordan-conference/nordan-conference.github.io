@@ -5,12 +5,16 @@ layout: home
 <!--
 
 ## **Nordic Complex Analysis Meeting** <br>
-*May 22–24, 2026 | Joensuu, Finland*
+*May 20–23, 2027 | Stavanger, Norway*
 
 -->
 
-We are pleased to announce the 27th iteration of Nordan, the annual Nordic conference on complex analysis. In 2026, for the first time in its history, the Nordan conference is held in Finland. The event takes place from May 22 to 24, at the Joensuu campus of the University of Eastern Finland. In connection with Nordan, a KAUS meeting for graduate students is organized on May 22, 2026. For more information about KAUS, visit [here](https://nordan-conference.github.io/kaus/).
+We are pleased to announce the 28th iteration of Nordan, the annual Nordic conference on complex analysis. In 2027 the Nordan conference will be held in Stavanger, Norway. The event takes place from May 21 to 23 at the Ullandhaug campus of the University of Stavanger. In connection with Nordan, a KAUS meeting for graduate students will be held on from May 20 to 21. For more information about KAUS, visit [here](https://nordan-conference.github.io/kaus/).
 
+Further information about the conference will be added in the near future.
+
+We look forward to welcoming you to Stavanger!
+<!--
 Nordan 2026 Overview:
 
 - Friday, May 22: The conference begins with a welcome dinner in the city center of Joensuu, offering participants a chance to meet and connect in a relaxed setting.
@@ -23,14 +27,16 @@ The final day includes four talks. The conference concludes at 14:40.
 The registration deadline is **March 23, 2026.** For more information, see the [Registration and Abstracts](https://nordan-conference.github.io/registration/) subpage. For detailed travel guidance, please visit the [Location](https://nordan-conference.github.io/location/) subpage.
 
 We look forward to welcoming you to Joensuu, Finland!
-
+-->
 Organizers: 
 <div class="row">
     <div class="column" style="width:90%;">
         <ul>
-            <li> Jouni Rättyä, University of Eastern Finland </li>
-            <li> Risto Korhonen, University of Eastern Finland </li>
-            <li> Janne Gröhn, University of Eastern Finland </li>
+            <li> Eirik Eik Svanes, University of Stavanger </li>
+            <li> Erlend Fornæss Wold, University of Oslo </li>
+            <li> Marius Irgens, Norwegian University of Science and Technology </li>
+            <li> Oleksandr Rashkovskiy, University of Stavanger </li>
+            <li> Tyson Ritter, University of Stavanger </li>
         </ul>
     </div>
     <!--
