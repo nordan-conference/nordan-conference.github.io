@@ -125,15 +125,16 @@ layout: default
   
 </style>
 
+<h1>Posters</h1>
+
+<p>All participants are invited to present their work in the form of posters. Posters will remain accessible for viewing throughout the conference. </p><br>
+
+<!--
 
 <h1>Booklets</h1>
 
 <p>Conference handbook (including abstracts): <a href="https://studentuef-my.sharepoint.com/:b:/g/personal/jgrohn_uef_fi/IQAlZWb1I6KUQYefFdz3CR1jAUSJyzJuzS2_O63xWPVe0Zo?e=0pIMXS">pdf-file</a><br>
 Timetable for Nordan 2026: <a href="https://studentuef-my.sharepoint.com/:b:/g/personal/jgrohn_uef_fi/IQAM_E4alfHeSbXKdSAhaLyPAR8j9-74VW7Ot1eZeRIIO9M?e=t6o2vk">pdf-file</a></p>
-
-<h1>Posters</h1>
-
-<p>All participants are invited to present their work in the form of posters. Posters will remain accessible for viewing throughout the conference. </p><br>
 
 <h1>Conference Program</h1>
 
@@ -473,3 +474,5 @@ products of generators of \(\mathcal K_x\).
 
 
   </div>
+
+-->
