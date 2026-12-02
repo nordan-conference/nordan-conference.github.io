@@ -71,7 +71,7 @@ conference:
   # Main landing page
   main:
     logo:
-      img: 'FinalLogo2.png'
+      img: 'Stavanger2027Logo.png'
     links:
       #- name: Program
       #  relative_url: /program/
@@ -148,7 +148,7 @@ conference:
     logo:
       img: 'FinalLogoKAUS.png'
     url: /kaus
-    title: KAUS 2026
+    title: KAUS 2027
     navigation:
       links:
         - name: Program
