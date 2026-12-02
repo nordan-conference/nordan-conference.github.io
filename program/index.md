@@ -129,6 +129,8 @@ layout: default
 
 <p>All participants are invited to present their work in the form of posters. Posters will remain accessible for viewing throughout the conference. </p><br>
 
+<h1>Speakers</h1>
+
 The list of confirmed speakers for Nordan 2027:
 
 <ul class="speaker-list">
