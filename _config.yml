@@ -47,7 +47,7 @@ conference:
       - name: Photos
         relative_url: /photos/
         activatable: false
-      - name: Booklets and Program
+      - name: Speakers and Program
         relative_url: /program/
         activatable: false
       - name: Location
