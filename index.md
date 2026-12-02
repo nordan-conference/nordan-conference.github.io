@@ -39,7 +39,7 @@ Organizers:
             <li> Eirik Eik Svanes, University of Stavanger </li>
             <li> Erlend Fornæss Wold, University of Oslo </li>
             <li> Marius Irgens, Norwegian University of Science and Technology </li>
-            <li> Oleksandr Rashkovskiy, University of Stavanger </li>
+            <li> Alexander Rashkovskii, University of Stavanger </li>
             <li> Tyson Ritter, University of Stavanger </li>
         </ul>
     </div>
