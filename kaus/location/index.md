@@ -2,6 +2,8 @@
 layout: kaus-default          
 ---
 
+<!--
+
 ## Traveling to and from Joensuu
 Finnair has updated the flight schedule for the Helsinki–Joensuu–Helsinki route. The travel details below reflect the situation as of Mar 27, 2026. For the latest schedules and booking details, please visit the [Finnair](https://www.finnair.com) website.
 
@@ -87,3 +89,4 @@ An alternative way to reach Joensuu is by train, which is cheaper but takes a li
 
 -->
 
+-->
