@@ -9,11 +9,11 @@ layout: home
 
 -->
 
-We are pleased to announce the 28th iteration of Nordan, the annual Nordic conference on complex analysis. In 2027 the Nordan conference will be held in Stavanger, Norway. The event takes place from May 21 to 23 at the Ullandhaug campus of the University of Stavanger. In connection with Nordan, a KAUS meeting for graduate students will be held on from May 20 to 21. For more information about KAUS, visit [here](https://nordan-conference.github.io/kaus/).
+We are pleased to announce the 28th iteration of Nordan, the annual Nordic conference on complex analysis and geometry. In 2027 the Nordan conference will be held in Stavanger, Norway. The event takes place on 21-23 May 2027 at the Ullandhaug campus of the University of Stavanger. In connection with Nordan, a KAUS meeting for graduate students will be held on 20-21 May 2027. For more information about KAUS, visit [here](https://nordan-conference.github.io/kaus/).
 
 Further information about the conference will be added in the near future.
 
-We look forward to welcoming you to Stavanger!
+We look forward to seeing you in Stavanger!
 <!--
 Nordan 2026 Overview:
 
@@ -49,4 +49,4 @@ Organizers:
 </div>
 
 
-![Koli](/assets/images/Koli.jpg)
+![Preikestolen](/assets/images/Preikestolen.png)
