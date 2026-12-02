@@ -13,6 +13,8 @@
 }
 </style>
 
+<!--
+
 <img src="general26/group.jpg" class="photo-frame" alt="Group photo">
 
 <br>
@@ -435,3 +437,5 @@
 </div>
 
 </div>
+
+-->
