@@ -14,7 +14,9 @@ We are pleased to announce the 28th iteration of Nordan, the annual Nordic confe
 Further information about the conference will be added in the near future.
 
 We look forward to seeing you in Stavanger!
+
 <!--
+
 Nordan 2026 Overview:
 
 - Friday, May 22: The conference begins with a welcome dinner in the city center of Joensuu, offering participants a chance to meet and connect in a relaxed setting.
@@ -27,7 +29,9 @@ The final day includes four talks. The conference concludes at 14:40.
 The registration deadline is **March 23, 2026.** For more information, see the [Registration and Abstracts](https://nordan-conference.github.io/registration/) subpage. For detailed travel guidance, please visit the [Location](https://nordan-conference.github.io/location/) subpage.
 
 We look forward to welcoming you to Joensuu, Finland!
+
 -->
+
 Organizers: 
 <div class="row">
     <div class="column" style="width:90%;">
