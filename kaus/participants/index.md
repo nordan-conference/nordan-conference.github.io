@@ -2,6 +2,7 @@
 layout: kaus-default
 ---
 
+<!--
 
 <style>  
  
@@ -195,3 +196,4 @@ The list of registered participants for KAUS 2026 (updated on Mar 22, 2026):
 </ul>
 
 
+-->
