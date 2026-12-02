@@ -1,6 +1,9 @@
 ---
 layout: default
 ---
+
+<!--
+
 ## Traveling to and from Joensuu
 Finnair has updated the flight schedule for the Helsinki–Joensuu–Helsinki route. The travel details below reflect the situation as of Mar 27, 2026. For the latest schedules and booking details, please visit the [Finnair](https://www.finnair.com) website.
 
@@ -54,3 +57,6 @@ For Joensuu campus map, see <a href="https://studentuef.sharepoint.com/:b:/s/www
 </p>
 
 <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1835.8178382786025!2d29.73737681307862!3d62.604782776264344!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x469b868f7da8806f%3A0x6a8e4134ecb816b9!2sIt%C3%A4-Suomen%20yliopisto%2C%20Metria!5e0!3m2!1sen!2sfi!4v1765368119584!5m2!1sen!2sfi" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+
+-->
