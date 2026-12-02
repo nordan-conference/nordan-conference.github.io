@@ -4,11 +4,12 @@ layout: default
 
 # Registration
 
+Information about registering for Nordan and KAUS will be added soon.
+
 <!--
 All participants are required to complete the registration form no later than March 23, 2026:
 
 <a href="https://registration.contio.fi/uef/Registration/Login?id=10171-T_10171-11706">registration form</a>
--->
 
 Registration is closed. For a list of registered participants, see [Participants](https://nordan-conference.github.io/participants/) subpage.
 
@@ -48,3 +49,5 @@ Let $\D$ denote the unit disc\dots
 \end{document}
 </code>
 </pre>
+
+-->
