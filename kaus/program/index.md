@@ -2,6 +2,8 @@
 layout: kaus-default
 ---
 
+<!--
+
 # Booklets
 
 <p>Conference handbook (including abstracts): <a href="https://studentuef-my.sharepoint.com/:b:/g/personal/jgrohn_uef_fi/IQAlZWb1I6KUQYefFdz3CR1jAUSJyzJuzS2_O63xWPVe0Zo?e=0pIMXS">pdf-file</a><br>
@@ -469,3 +471,5 @@ We obtain some necessary conditions for \eqref{dagger} to have meromorphic solut
         </tr>
     </table>
 <div>
+
+-->
