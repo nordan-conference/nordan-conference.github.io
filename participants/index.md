@@ -5,10 +5,6 @@ layout: default
 
 <style>  
 
-<!--
- 
-    
-
     .participant-list {
         max-width: 800px;
         padding: 0;
@@ -57,6 +53,8 @@ layout: default
 
 </style>
 
+
+<!--
 
 The list of registered participants for Nordan 2026 (updated on Mar 31, 2026):
 
@@ -402,15 +400,6 @@ The list of registered participants for Nordan 2026 (updated on Mar 31, 2026):
   </ul>
   </li>
 
-  <!--
-  <li class="participant">
-  <span class="name">Fanglei Wu</span>
-  <ul class="affiliations">
-    <li>University of Eastern Finland (Finland)</li>
-  </ul>
-  </li>
-  -->
-
   <li class="participant">
   <span class="name">Elizabeth Wulcan</span>
   <ul class="affiliations">
@@ -418,7 +407,7 @@ The list of registered participants for Nordan 2026 (updated on Mar 31, 2026):
   </ul>
   </li>
 
-<li class="participant">
+  <li class="participant">
   <span class="name">Fani Xerakia</span>
   <ul class="affiliations">
     <li>University of Vienna (Austria)</li>
