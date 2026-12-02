@@ -199,7 +199,7 @@ The list of confirmed speakers for Nordan 2027:
   </li>
   
   <li class="speaker">
-  <span class="name">Oleksandr Rashkovskiy</span>
+  <span class="name">Alexander Rashkovskii</span>
 	<ul class="affiliations">
       <li>University of Stavanger (Norway)</li>
     </ul>
