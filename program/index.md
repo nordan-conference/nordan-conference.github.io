@@ -135,92 +135,72 @@ The list of confirmed speakers for Nordan 2027:
 
 <li class="speaker">
   <span class="name">Xu Wang</span>
-  <!--
-	<ul class="affiliations">
-      <li>Lund University (Sweden)</li>
-	  -->
-  </ul>
+  	<ul class="affiliations">
+      <li>Norwegian University of Science and Technology (Norway)</li>
+	</ul>
   </li>
 
 <li class="speaker">
   <span class="name">Rolf Andreasson</span>
-  <!--
-	<ul class="affiliations">
-      <li>Lund University (Sweden)</li>
-	  -->
-  </ul>
+  	<ul class="affiliations">
+      <li>Chalmers University of Technology (Sweden)</li>
+	</ul>
   </li>
   
 <li class="speaker">
   <span class="name">Ludvig Svensson</span>
-  <!--
-	<ul class="affiliations">
-      <li>Lund University (Sweden)</li>
-	  -->
-  </ul>
+  	<ul class="affiliations">
+      <li>Chalmers University of Technology (Sweden)</li>
+	</ul>
   </li>
   
   <li class="speaker">
   <span class="name">Han Peters</span>
-  <!--
-	<ul class="affiliations">
-      <li>Lund University (Sweden)</li>
-	  -->
+  	<ul class="affiliations">
+      <li>University of Amsterdam (Netherlands)</li>
   </ul>
   </li>
   
   <li class="speaker">
   <span class="name">Jakob Hultgren</span>
-  <!--
 	<ul class="affiliations">
-      <li>Lund University (Sweden)</li>
-	  -->
+      <li>Umeå University (Sweden)</li>
   </ul>
   </li>
   
   <li class="speaker">
   <span class="name">Frank Kutzschebauch</span>
-  <!--
 	<ul class="affiliations">
-      <li>Lund University (Sweden)</li>
-	  -->
+      <li>University of Bern (Switzerland)</li>
   </ul>
   </li>
   
   <li class="speaker">
   <span class="name">Frank Wikström</span>
-  <!--
 	<ul class="affiliations">
       <li>Lund University (Sweden)</li>
-	  -->
   </ul>
   </li>
   
   <li class="speaker">
   <span class="name">Chinh H. Lu</span>
-  <!--
 	<ul class="affiliations">
-      <li>Lund University (Sweden)</li>
-	  -->
+      <li>Institut Universitaire de France & Univ Angers (France)</li>
   </ul>
   </li>
   
   <li class="speaker">
   <span class="name">Risto Korhonen</span>
-  <!--
 	<ul class="affiliations">
-      <li>Lund University (Sweden)</li>
-	  -->
+      <li>University of Eastern Finland (Finland)</li>
   </ul>
   </li>
   
   <li class="speaker">
   <span class="name">Oleksandr Rashkovskiy</span>
-  <!--
 	<ul class="affiliations">
-      <li>Lund University (Sweden)</li>
-	  -->
-  </ul>
+      <li>University of Stavanger (Norway)</li>
+    </ul>
   </li>
   
 </ul>
